@@ -4,7 +4,8 @@ Code, data and figure sources for the manuscript
 
 > F. G. Montoya, A. Alcayde, F. M. Arrabal-Campos, S. Sánchez Acevedo and
 > J. Ventura, "Geometric Analysis of Converter-Driven Oscillations From the
-> Three-Phase Current Orbit," manuscript in preparation, 2026.
+> Three-Phase Current Orbit," submitted to IEEE Transactions on Power
+> Delivery, 2026.
 
 F. G. Montoya, A. Alcayde, F. M. Arrabal-Campos and J. Ventura are with the
 Universidad de Almería, Spain. S. Sánchez Acevedo is with SINTEF Energy
