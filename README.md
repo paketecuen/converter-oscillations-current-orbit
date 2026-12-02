@@ -10,6 +10,10 @@ F. G. Montoya, A. Alcayde, F. M. Arrabal-Campos and J. Ventura are with the
 Universidad de Almería, Spain. S. Sánchez Acevedo is with SINTEF Energy
 Research, Trondheim, Norway. Corresponding author: Francisco G. Montoya.
 
+The releases of this repository are archived in Zenodo. The DOI of all
+versions is
+[10.5281/zenodo.24758443](https://doi.org/10.5281/zenodo.24758443).
+
 The manuscript treats the current of a three-wire converter as a vector in a
 plane and compares successive turns of its orbit using geometric algebra. The
 difference between two turns, the chord, cancels the fundamental and its
