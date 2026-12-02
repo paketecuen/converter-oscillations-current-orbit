@@ -1,0 +1,23 @@
+PWM candidates: power_PWMGenerator2Level | power_PWMGenerator2Level/PWM Generator (2-Level)
+reference block: spsPWMGenerator2LevelLib/PWM Generator (2-Level)
+   PWM mask ModulatorType    = Three-phase bridge (6 pulses) Generator type:  [popup(Single-phase half-bridge (2 pulses)|Single-phase full-bridge (4 pulses)|Single-phase full-bridge - Bipolar modulation (4 pulses)|Three-phase bridge (6 pulses))]
+   PWM mask ModulatorMode    = Unsynchronized               Mode of operation:  [popup(Synchronized|Unsynchronized)]
+   PWM mask Fc               = 33*50                         Frequency (Hz):  [edit]
+   PWM mask Pc               = 90                           Initial phase (degrees):  [edit]
+   PWM mask nF               = 27                           Switching ratio (carrier frequency / output frequency):  [edit]
+   PWM mask MinMax           = [ -1  1 ]                    Minimum and maximum values: [ Min Max ]  [edit]
+   PWM mask SamplingTechnique = Natural                      Sampling technique:  [popup(Natural|Asymmetrical regular (double edge)|Symmetrical regular (single edge))]
+   PWM mask ModulatingSignals = off                          Internal generation of reference signal  [checkbox]
+   PWM mask m                = 0.8                          Modulation index:  [edit]
+   PWM mask Freq             = 60                           Frequency (Hz):  [edit]
+   PWM mask Phase            = 0                            Phase (degrees):  [edit]
+   PWM mask Ts               = Ts                           Sample time (s):  [edit]
+   PWM mask ShowCarrierOutport = off                          Show measurement port  [checkbox]
+switched bridge wired (IGBT / Diodes + power_PWMGenerator2Level/PWM Generator (2-Level))
+   carrier Fc = 2000 Hz (mode Unsynchronized)
+[   201 s] sw_sync_showcase   Lg=0.8mH wn=240 wV=50 fpwm=2000 | P mean=-0.045 std=1.528 | f 3.0846..8.0697 | |Ig|max=3.01 | 197 s sim
+   carrier Fc = 2030 Hz (mode Unsynchronized)
+[   418 s] sw_async_showcase  Lg=0.8mH wn=240 wV=50 fpwm=2030 | P mean=-0.045 std=1.534 | f 2.9878..8.0580 | |Ig|max=3.17 | 217 s sim
+   carrier Fc = 2000 Hz (mode Unsynchronized)
+[   578 s] sw_sync_stable     Lg=0.5mH wn=240 wV=50 fpwm=2000 | P mean=0.201 std=0.258 | f 0.0687..1.8101 | |Ig|max=1.25 | 161 s sim
+   carrier Fc = 2000 Hz (mode Unsynchronized)

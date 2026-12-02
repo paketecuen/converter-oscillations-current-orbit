@@ -1,0 +1,7 @@
+[    38 s] hyst src 320       | P std first3s=0.134 last3s=0.149 | f min=0.833 max=1.124 | |Ig|max=0.79 pu
+[    67 s] hyst at 330        | P std first3s=0.147 last3s=0.147 | f min=0.834 max=1.124 | |Ig|max=0.77 pu
+[    92 s] hyst at 340        | P std first3s=0.144 last3s=0.144 | f min=0.835 max=1.124 | |Ig|max=0.76 pu
+[   116 s] hyst at 350        | P std first3s=0.141 last3s=0.141 | f min=0.837 max=1.122 | |Ig|max=0.74 pu
+[   142 s] hyst at 360        | P std first3s=0.136 last3s=0.136 | f min=0.843 max=1.119 | |Ig|max=0.71 pu
+HYST/E4X DONE in 142 s
+exit=0

@@ -1,0 +1,67 @@
+# IMPLEMENTATION NOTE — 2026-10-18 16:51 CEST: e2_retspec.m rewritten with an FFT cross-correlation (same tau grid, same quantity; max |dr| = 4e-6 vs the interp1 version, 10x faster) and cmp_mpencil decimation 5 -> 2.5 kS/s (comparator cost). Development battery out12 identical to out11 (0 changed rows, identical defects; 57 s instead of 6 min). The v5.1 definition and rule are unchanged; new hash of the implementation file:
+8501a0dd5e1f8a8b6e9212082bfaa7401fb1227074bdb6a7056d8dd57d448329  e2_retspec.m
+7460b45a572eb910c9d94e3f4bebc15e7acfc18ff75b359439f916ae7fc1b1b0  cmp_mpencil.m
+
+# FREEZE geo_v5.1 — 2026-10-18 12:56 CEST (supersedes the v5 entries of 00:18 and 01:05; declared BEFORE any held-out run)
+# Changes v5 -> v5.1, all motivated by the switched plants of E5 (see RESULTS_E5.md) and re-validated on the development set (out11: geo 53/53, sweeps 44/48 and 0 false alarms, identical to v5):
+#   (1) declared monitoring band: causal Hamming FIR low-pass at f_band = 1.5 kHz (order ~6 fs/f_band), group delay removed and counted in the latency, warm-up discarded;
+#   (2) slips counted on the angle of the one-period MEAN complex power (not on the instantaneous v-i angle); loss of synchronism also when the voltage-locked current fraction rho_lock < 0.1;
+#   (3) displacement rotation rate fD measured in the clock frame (D demodulated by the integrated local frequency), not in the tangent frame;
+#   (4) noise floor = top-decile sigma of the unfiltered record scaled by the band fraction.
+# Sequence rule for scoring (declared): once a record's window reports LOSS-OF-SYNC, later windows of that record keep the flag (a desynchronized steady state is reported by its morphology); held-out records must start from the pre-event steady state.
+3ee17ec8d4741f4586202cf984ca030fbe39901e06683e2efa484aa908984a8e  geo_v5.m
+0a2edec1d60fa21d6717a42da40fcc39e9b881fc13b428a1a7ac88eeeae4dd51  e2_opts.m
+df7ac450f8f7d51afaee8c117442a3090630c04ba561636071d7156e3b4c0541  e2_decide.m
+94462b0d7344ae396a2c3659fb8b29a4bf8312b3706d5e3c4bf8ec3197bb30b9  e2_localperiod.m
+d198c3db2b8a63dfbe3a765d6f3d2edfddf9e90858887e98d74f8d063b8244f9  e2_carrier.m
+e1ced788b1c77253c3882550b4e20f93fd6667de9efb0b4fe10b672f6d01d91f  e2_polar2.m
+1aa67e1b63a7f2f39f065c2abf4fa849a826d73a3986e7ac9aa817898b4abb36  e2_retspec.m
+1abbeb9749e42a57214787d375d9040a978d3908fa5c02daee5168a8a6d82d5a  e2_medfreq.m
+f638bbd31404c87e936603435f784cea4fd7477f789112587bf85e9c072fdaa4  e2_topdecile_sigma.m
+
+# comparators and runners (independent code, not part of the freeze; versions of run out11):
+91925ba07e1e210443308e90cc7e412f066f9c3df67bf333a7dc6fe4b8e566ad  cmp_pmu.m
+70c846a62e90bb993415a7cb6cc48786ea0f62a379e3e55495dfad3d24eff5eb  cmp_tfls.m
+e4eecaac679ecffe78117e5aaa41463c8240a3b4a821113c3ed73554e3757f21  cmp_mpencil.m
+60bb6864702d5c880c0d69228584da5644637069e06f76f44d68b2d791bf0eea  cmp_gdsc.m
+d1c4929e9eb5ff63e71c96ac12b1ec81fb8f90bcc5b61e88e080e10c1d123050  cmp_eta.m
+b1694b61a3b128c08dc0c23d37f1da56b4f88bb5c288e1f3307c44e369c27861  cmp_pq.m
+90ded64e83b269e44a728914be021286130d6ad8defba8af28f573ac304acb4b  cmp_lissajous.m
+46e62949ca9ef37501f66bcd3766b5ec1cde9d5b4a2d3a28c37ee65b2ea6b375  run_E2.m
+ab6e102130b90861600a1984dea2ee154ff0229782c2a2e01b26217458257eff  run_E2_sweeps.m
+
+# ---- previous entries ----
+# # FREEZE geo_v5 — 2026-10-18 01:05 CEST (final development-set version; supersedes the 00:18 entry)
+# # SHA-256 of the frozen geometric pipeline (decision rule and thresholds included). Any later change requires a new freeze entry, declared in RESULTS_E2.md.
+# b0f8f9d38ba429d8d0a0c5b4a8d4599382094946a9d79b357b4e044d8a57ad3a  geo_v5.m
+# 248e6efbb0103e7573eaa35bc9ceb157cd0470a0885493685510fde63ba5bdba  e2_opts.m
+# 8451095208a8f5f8c9d354752009f61351976ed3e5bdc75bbc89b158ed235bea  e2_decide.m
+# 94462b0d7344ae396a2c3659fb8b29a4bf8312b3706d5e3c4bf8ec3197bb30b9  e2_localperiod.m
+# d198c3db2b8a63dfbe3a765d6f3d2edfddf9e90858887e98d74f8d063b8244f9  e2_carrier.m
+# e1ced788b1c77253c3882550b4e20f93fd6667de9efb0b4fe10b672f6d01d91f  e2_polar2.m
+# 1aa67e1b63a7f2f39f065c2abf4fa849a826d73a3986e7ac9aa817898b4abb36  e2_retspec.m
+# 1abbeb9749e42a57214787d375d9040a978d3908fa5c02daee5168a8a6d82d5a  e2_medfreq.m
+# f638bbd31404c87e936603435f784cea4fd7477f789112587bf85e9c072fdaa4  e2_topdecile_sigma.m
+# 
+# # comparators and runners (independent code, not part of the freeze; versions of the final development run out5; out6 adds cmp_lissajous and the runner line below):
+# 90ded64e83b269e44a728914be021286130d6ad8defba8af28f573ac304acb4b  cmp_lissajous.m
+# 46e62949ca9ef37501f66bcd3766b5ec1cde9d5b4a2d3a28c37ee65b2ea6b375  run_E2.m
+# # (out5 versions of the other comparators follow)
+# 91925ba07e1e210443308e90cc7e412f066f9c3df67bf333a7dc6fe4b8e566ad  cmp_pmu.m
+# 70c846a62e90bb993415a7cb6cc48786ea0f62a379e3e55495dfad3d24eff5eb  cmp_tfls.m
+# e4eecaac679ecffe78117e5aaa41463c8240a3b4a821113c3ed73554e3757f21  cmp_mpencil.m
+# 60bb6864702d5c880c0d69228584da5644637069e06f76f44d68b2d791bf0eea  cmp_gdsc.m
+# d1c4929e9eb5ff63e71c96ac12b1ec81fb8f90bcc5b61e88e080e10c1d123050  cmp_eta.m
+# b1694b61a3b128c08dc0c23d37f1da56b4f88bb5c288e1f3307c44e369c27861  cmp_pq.m
+# e935afc9549f628c5ba0d3265fa92ba075090b48e00099f5fdd4798f02766cea  run_E2.m
+# ab6e102130b90861600a1984dea2ee154ff0229782c2a2e01b26217458257eff  run_E2_sweeps.m
+# 
+# # superseded entry (00:18, before the clock fallback and the bounded-or-continuous validity):
+# #   b0f8f9d38ba429d8d0a0c5b4a8d4599382094946a9d79b357b4e044d8a57ad3a  geo_v5.m
+# #   248e6efbb0103e7573eaa35bc9ceb157cd0470a0885493685510fde63ba5bdba  e2_opts.m
+# #   8451095208a8f5f8c9d354752009f61351976ed3e5bdc75bbc89b158ed235bea  e2_decide.m
+# #   1cfb74830572fe0fdd110f5457ce028116441cb959e252d0bc76e877029a50d0  e2_localperiod.m
+# #   e1ced788b1c77253c3882550b4e20f93fd6667de9efb0b4fe10b672f6d01d91f  e2_polar2.m
+# #   1aa67e1b63a7f2f39f065c2abf4fa849a826d73a3986e7ac9aa817898b4abb36  e2_retspec.m
+# #   1abbeb9749e42a57214787d375d9040a978d3908fa5c02daee5168a8a6d82d5a  e2_medfreq.m
+# #   f638bbd31404c87e936603435f784cea4fd7477f789112587bf85e9c072fdaa4  e2_topdecile_sigma.m

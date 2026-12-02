@@ -1,0 +1,7 @@
+Stop blocks: 0
+baseline (no surgery)        samples=20001 tend=0.400 | P(end)=0.200 f(end)=1.000 |Ig|max=0.28
+angle only, offset +0.00     samples=20001 tend=0.400 | P(end)=-2.864 f(end)=59.897 |Ig|max=10.82
+angle only, offset +1.57     samples=20001 tend=0.400 | P(end)=0.200 f(end)=1.000 |Ig|max=0.28
+angle only, offset -1.57     samples=20001 tend=0.400 | P(end)=2.146 f(end)=1.000 |Ig|max=6.84
+angle only, offset +3.14     samples=20001 tend=0.400 | P(end)=1.755 f(end)=-65.832 |Ig|max=4.88
+exit=0

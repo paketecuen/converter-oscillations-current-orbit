@@ -1,0 +1,9 @@
+[    49 s] gfml_A_SCR0.55               LOSS-OF-SYNC  P=0.139 std=0.3545 fdev=0.289 Igmax=1.02  CHECK
+[    68 s] gfml_A_SCR0.70               STABLE        P=0.689 std=0.0343 fdev=0.375 Igmax=0.84  CHECK
+[    90 s] gfml_A_SCR0.80               STABLE        P=0.701 std=0.0148 fdev=0.375 Igmax=0.81  CHECK
+[   113 s] gfml_A_SCR2.00               STABLE        P=0.700 std=0.0019 fdev=0.375 Igmax=0.73  CHECK
+[   132 s] gfml_B_th0.7                 STABLE        P=0.496 std=0.0226 fdev=0.375 Igmax=0.52  CHECK
+[   150 s] gfml_B_th1.1                 STABLE        P=0.493 std=0.0346 fdev=0.375 Igmax=0.54  CHECK
+[   168 s] gfml_B_th1.5                 LOSS-OF-SYNC  P=0.490 std=0.0405 fdev=0.375 Igmax=0.54  CHECK
+E6 GFM_L CAPTURE DONE in 168 s
+exit=0

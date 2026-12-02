@@ -1,0 +1,66 @@
+PWM candidates: power_PWMGenerator2Level | power_PWMGenerator2Level/PWM Generator (2-Level)
+reference block: spsPWMGenerator2LevelLib/PWM Generator (2-Level)
+   PWM mask ModulatorType    = Three-phase bridge (6 pulses) Generator type:  [popup(Single-phase half-bridge (2 pulses)|Single-phase full-bridge (4 pulses)|Single-phase full-bridge - Bipolar modulation (4 pulses)|Three-phase bridge (6 pulses))]
+   PWM mask ModulatorMode    = Unsynchronized               Mode of operation:  [popup(Synchronized|Unsynchronized)]
+   PWM mask Fc               = 33*50                         Frequency (Hz):  [edit]
+   PWM mask Pc               = 90                           Initial phase (degrees):  [edit]
+   PWM mask nF               = 27                           Switching ratio (carrier frequency / output frequency):  [edit]
+   PWM mask MinMax           = [ -1  1 ]                    Minimum and maximum values: [ Min Max ]  [edit]
+   PWM mask SamplingTechnique = Natural                      Sampling technique:  [popup(Natural|Asymmetrical regular (double edge)|Symmetrical regular (single edge))]
+   PWM mask ModulatingSignals = off                          Internal generation of reference signal  [checkbox]
+   PWM mask m                = 0.8                          Modulation index:  [edit]
+   PWM mask Freq             = 60                           Frequency (Hz):  [edit]
+   PWM mask Phase            = 0                            Phase (degrees):  [edit]
+   PWM mask Ts               = Ts                           Sample time (s):  [edit]
+   PWM mask ShowCarrierOutport = off                          Show measurement port  [checkbox]
+regular sampling: 2 ZOH blocks at 250 us on the control inputs, PWM double-edge regular sampling
+switched bridge wired (IGBT / Diodes + power_PWMGenerator2Level/PWM Generator (2-Level))
+Output_Delay set to 125e-6 (PWM half-carrier delay removed from the equivalent delay)
+   carrier Fc = 2000 Hz (mode Unsynchronized)
+[    18 s] swz_sync_stable    FAILED: Error using capture_e5_gfl_sw5/run1 (line 89)
+Error due to multiple causes.
+Caused by:
+    Error using capture_e5_gfl_sw5/run1 (line 89)
+    Invalid setting for fixed-step size (2.0E-6) in model 'GFL_test'. All sample
+    times in your model must be an integer multiple of the fixed-step size.
+    Error using capture_e5_gfl_sw5/run1 (line 89)
+    The sample time offset (0.000125) of 'GFL_test/Mean Model 2-Level
+    L-filter/Bridge_Model/E5PWM/Sampling/Unsync
+    Asymmetrical/Unsync_AsymmetricalSampling/Zero-Order Hold' is not an integer
+    multiple of the fixed step size (2.0E-6) specified for model.
+   carrier Fc = 2000 Hz (mode Unsynchronized)
+[    21 s] swz_sync_showcase  FAILED: Error using capture_e5_gfl_sw5/run1 (line 89)
+Error due to multiple causes.
+Caused by:
+    Error using capture_e5_gfl_sw5/run1 (line 89)
+    Invalid setting for fixed-step size (2.0E-6) in model 'GFL_test'. All sample
+    times in your model must be an integer multiple of the fixed-step size.
+    Error using capture_e5_gfl_sw5/run1 (line 89)
+    The sample time offset (0.000125) of 'GFL_test/Mean Model 2-Level
+    L-filter/Bridge_Model/E5PWM/Sampling/Unsync
+    Asymmetrical/Unsync_AsymmetricalSampling/Zero-Order Hold' is not an integer
+    multiple of the fixed step size (2.0E-6) specified for model.
+   carrier Fc = 2040.8163 Hz (mode Unsynchronized)
+[    22 s] swz_async_showcase FAILED: Error using capture_e5_gfl_sw5/run1 (line 89)
+Error in 'GFL_test/Mean Model 2-Level L-filter/Bridge_Model/E5PWM': Failed to
+evaluate mask initialization commands.
+Caused by:
+    Error using capture_e5_gfl_sw5/run1 (line 89)
+    Invalid parameter in the 'GFL_test/Mean Model 2-Level
+    L-filter/Bridge_Model/E5PWM' block: In order to use the regular sampling
+    techniques, the generator sample time must be an integer submultiple of the
+    sampling period.
+     The sampling period = Carrier period/2 = '0.000245' s
+   carrier Fc = 2040.8163 Hz (mode Unsynchronized)
+[    24 s] swz_async_stable   FAILED: Error using capture_e5_gfl_sw5/run1 (line 89)
+Error in 'GFL_test/Mean Model 2-Level L-filter/Bridge_Model/E5PWM': Failed to
+evaluate mask initialization commands.
+Caused by:
+    Error using capture_e5_gfl_sw5/run1 (line 89)
+    Invalid parameter in the 'GFL_test/Mean Model 2-Level
+    L-filter/Bridge_Model/E5PWM' block: In order to use the regular sampling
+    techniques, the generator sample time must be an integer submultiple of the
+    sampling period.
+     The sampling period = Carrier period/2 = '0.000245' s
+GFL SWITCHED DONE in 24 s
+exit=0

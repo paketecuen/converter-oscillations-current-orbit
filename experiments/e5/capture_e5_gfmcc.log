@@ -1,0 +1,118 @@
+[Warning: Matching "From" for "Goto" 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control loops/Inner
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[   126 s] stable_sync    wn_CC=1000 fpwm=2000 | steps=337336 (mean 1.19e-05 s) | P mean=0.600 std=0.004 | f 0.5501..1.0868 | |Ig|max=0.86 | 126 s sim
+[Warning: Matching "From" for "Goto" 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control loops/Inner
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[   284 s] N5k_sync       wn_CC=5000 fpwm=2000 | steps=406422 (mean 9.84e-06 s) | P mean=0.600 std=0.334 | f 0.5515..1.0905 | |Ig|max=2.70 | 158 s sim
+[Warning: Matching "From" for "Goto" 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control loops/Inner
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[   436 s] N8k_sync       wn_CC=8000 fpwm=2000 | steps=472498 (mean 8.47e-06 s) | P mean=0.600 std=0.708 | f 0.5430..1.0733 | |Ig|max=3.22 | 152 s sim
+[Warning: Matching "From" for "Goto" 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control loops/Inner
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[> In capture_e5_gfmcc/run1 (line 36)
+[   545 s] stable_async   wn_CC=1000 fpwm=2030 | steps=340360 (mean 1.18e-05 s) | P mean=0.600 std=0.004 | f 0.5501..1.0868 | |Ig|max=0.86 | 109 s sim
+GFM_CC DETAILED DONE in 545 s
+exit=0

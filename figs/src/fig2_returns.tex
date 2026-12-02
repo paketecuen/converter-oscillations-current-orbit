@@ -1,0 +1,18 @@
+\documentclass[border=1pt]{standalone}
+\input{common}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[name=a, width=8.6cm, height=5cm, xlabel={delay $\tau$ (ms)}, ylabel={return residual $r(\tau)$}, title={(a) a return kept after differencing}, xmin=40, xmax=55, ymin=0, ymax=0.3, ytick={0,0.1,0.2,0.3}, legend pos=north east]
+\addplot[cA] table[x=tau_ms, y=r_raw] {../data/fig2_returns.dat}; \addlegendentry{current}
+\addplot[cB, dashed] table[x=tau_ms, y=r_dist] {../data/fig2_returns.dat}; \addlegendentry{with harmonics}
+\addplot[cC] table[x=tau_ms, y=r_chord] {../data/fig2_returns.dat}; \addlegendentry{its chord}
+\node[font=\scriptsize, anchor=west] at (axis cs:47.7,0.018) {47.2 ms, $r=0.011$};
+\node[font=\scriptsize, cB, anchor=east] at (axis cs:46.6,0.05) {46.9 ms, $0.041$};
+\end{axis}
+\begin{axis}[name=b, at={(a.east)}, anchor=west, xshift=1.5cm, width=8.6cm, height=5cm, xlabel={delay $\tau$ (ms)}, ylabel={optimal rotation $\theta^*(\tau)$ (deg)}, title={(b) rotation associated with the return}, xmin=40, xmax=55, ymin=-180, ymax=180, ytick={-180,-90,0,90,180}, unbounded coords=jump]
+\addplot[cA] table[x=tau_ms, y=theta] {../data/fig2_theta.dat};
+\addplot[only marks, mark=*, mark size=1.6pt, cB] coordinates {(47.2,129.7)};
+\node[font=\scriptsize, anchor=north west, align=left] at (axis cs:48.0,105) {47.2 ms, $129.7^\circ$\\predicted $129.6^\circ$};
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,263 @@
+[    54 s] gfl_stab_L05_wn300_P05       STABLE        P=0.500 std=0.0015 fdev=0.400 Igmax=0.71  CHECK
+[    70 s] gfl_stab_L06_wn240_P08       STABLE        P=0.800 std=0.1481 fdev=0.351 Igmax=1.49  CHECK
+[    84 s] gfl_stab_L07_wn360_P02       STABLE        P=0.200 std=0.0006 fdev=0.400 Igmax=0.28  CHECK
+[   101 s] gfl_stab_L04_wn180_P05       STABLE        P=0.500 std=0.0015 fdev=0.400 Igmax=0.71  CHECK
+[   116 s] gfl_stab_L05_wn240_wV150     STABLE        P=0.200 std=0.0006 fdev=0.400 Igmax=0.28  CHECK
+[   141 s] gfl_osc_L09_wn360_P02        MOD           P=0.200 std=0.1910 fdev=0.413 Igmax=0.87  verified
+[   165 s] gfl_osc_L085_wn280_P02       MOD           P=-0.035 std=1.4031 fdev=6.828 Igmax=2.56  CHECK
+[   188 s] gfl_osc_L075_wn230_P02       MOD           P=0.201 std=0.1407 fdev=0.442 Igmax=0.85  verified
+[   211 s] gfl_osc_L08_wn260_P05        MOD           P=0.004 std=1.4989 fdev=5.213 Igmax=2.89  CHECK
+[   234 s] gfl_osc_L05_wn240_wV270      MOD           P=0.199 std=0.1963 fdev=0.359 Igmax=1.26  verified
+[   258 s] gfl_osc_L05_wn240_wV290_P05  MOD           P=0.043 std=1.9755 fdev=3.826 Igmax=4.46  CHECK
+[   274 s] gfl_col_L09_wn240_P02        LOSS-OF-SYNC  P=-0.040 std=1.3486 fdev=6.706 Igmax=2.44  verified
+[   291 s] gfl_col_L10_wn300_P02        LOSS-OF-SYNC  P=-0.029 std=1.2542 fdev=6.802 Igmax=2.24  verified
+[   308 s] gfl_col_L05_wn240_wV380      LOSS-OF-SYNC  P=-0.110 std=1.8798 fdev=5.035 Igmax=4.08  verified
+[   324 s] gfl_col_L08_wn200_P05        LOSS-OF-SYNC  P=-0.026 std=1.4820 fdev=5.618 Igmax=2.82  verified
+[Warning: Matching "From" for "Goto" 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control loops/Inner
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[   348 s] gfmcc_avg_wn3000             STABLE        P=0.600 std=0.0020 fdev=0.450 Igmax=0.85  CHECK
+[Warning: Matching "From" for "Goto" 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control loops/Inner
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[   382 s] gfmcc_avg_wn4000             STABLE        P=0.600 std=0.1437 fdev=0.450 Igmax=1.11  CHECK
+[Warning: Matching "From" for "Goto" 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control loops/Inner
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[   451 s] gfmcc_avg_wn6500             RESONANCE     P=0.600 std=0.1591 fdev=0.448 Igmax=1.79  verified
+[Warning: Matching "From" for "Goto" 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control loops/Inner
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[   521 s] gfmcc_avg_wn9000             RESONANCE     P=0.600 std=0.2701 fdev=0.449 Igmax=2.04  verified
+[Warning: Matching "From" for "Goto" 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control loops/Inner
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[   645 s] gfmcc_det_wn4000_sync        STABLE        P=0.600 std=0.2468 fdev=0.450 Igmax=1.68  CHECK
+[Warning: Matching "From" for "Goto" 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control loops/Inner
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[   765 s] gfmcc_det_wn3000_async       STABLE        P=0.600 std=0.0035 fdev=0.450 Igmax=0.86  CHECK
+[Warning: Matching "From" for "Goto" 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control loops/Inner
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[   950 s] gfmcc_det_wn6500_sync        RESONANCE     P=0.598 std=0.6798 fdev=0.459 Igmax=3.58  verified
+[Warning: Matching "From" for "Goto" 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control loops/Inner
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 3' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[Warning: 'Output Port 1' of 'GFM_CC/GFM_CC LCL_FILTER_VSC/Control
+[> In capture_e6>gfmcc (line 122)
+[  1114 s] gfmcc_det_wn9000_async       RESONANCE     P=0.600 std=0.6672 fdev=0.457 Igmax=3.57  verified
+[  1134 s] gfml A_SCR0.55 FAILED: Error using capture_e6>acq (line 19)
+Unrecognized field name "VM".
+[  1150 s] gfml A_SCR0.70 FAILED: Error using capture_e6>acq (line 19)
+Unrecognized field name "VM".
+[  1165 s] gfml A_SCR0.80 FAILED: Error using capture_e6>acq (line 19)
+Unrecognized field name "VM".
+[  1180 s] gfml A_SCR2.00 FAILED: Error using capture_e6>acq (line 19)
+Unrecognized field name "VM".
+[  1193 s] gfml B_th0.7 FAILED: Error using capture_e6>acq (line 19)
+Unrecognized field name "VM".
+[  1206 s] gfml B_th1.1 FAILED: Error using capture_e6>acq (line 19)
+Unrecognized field name "VM".
+[  1218 s] gfml B_th1.5 FAILED: Error using capture_e6>acq (line 19)
+Unrecognized field name "VM".
+E6 CAPTURE DONE in 1218 s
+exit=0

@@ -1,0 +1,33 @@
+\documentclass[border=1pt]{standalone}
+\input{common}
+\begin{document}
+\begin{tikzpicture}
+% ---- (a) schematic: three consecutive chords and the two oriented areas ----
+\begin{axis}[name=a, width=5.9cm, height=5.3cm, axis equal image, xlabel={component 1}, ylabel={component 2}, title={(a) consecutive oriented areas}, xmin=-0.9, xmax=1.75, ymin=-0.3, ymax=1.95, xtick={-1,0,1}, ytick={0,1}]
+\coordinate (O) at (axis cs:0,0);
+\coordinate (D0) at (axis cs:1.0,0.25);
+\coordinate (D1) at (axis cs:0.45,0.95);
+\coordinate (D2) at (axis cs:-0.55,0.8);
+\fill[cA, opacity=0.18] (O) -- (D0) -- ($(D0)+(D1)-(O)$) -- (D1) -- cycle;
+\fill[cB, opacity=0.18] (O) -- (D1) -- ($(D1)+(D2)-(O)$) -- (D2) -- cycle;
+\draw[-{Stealth[length=4pt]}, line width=0.7pt, cE] (O) -- (D0) node[font=\scriptsize, anchor=west] {$\bm{d}_n$};
+\draw[-{Stealth[length=4pt]}, line width=0.7pt, cE] (O) -- (D1) node[font=\scriptsize, anchor=south west] {$\bm{d}_{n+1}$};
+\draw[-{Stealth[length=4pt]}, line width=0.7pt, cE] (O) -- (D2) node[font=\scriptsize, anchor=south] {$\bm{d}_{n+2}$};
+\node[font=\scriptsize, cA] at (axis cs:0.78,0.6) {$b_n$};
+\node[font=\scriptsize, cB] at (axis cs:-0.1,0.95) {$b_{n+1}$};
+\end{axis}
+% ---- (b) amplitudes on the growing record ----
+\begin{axis}[name=b, at={(a.east)}, anchor=west, xshift=1.35cm, width=5.9cm, height=5.3cm, ymode=log, xlabel={time (s)}, ylabel={amplitude / initial value}, title={(b) growing converter oscillation}, xmin=1.5, xmax=2.5, ymin=0.9, ymax=12, legend pos=north west]
+\addplot[cA, line width=0.8pt] table[x=t, y=R_norm] {../data/fig3_areas.dat}; \addlegendentry{area amplitude $R_n$}
+\addplot[cB, line width=0.7pt] table[x=t, y=N_norm] {../data/fig3_areas.dat}; \addlegendentry{chord rms}
+\end{axis}
+% ---- (c) residuals of the two logarithmic fits ----
+\begin{axis}[name=c, at={(b.east)}, anchor=west, xshift=1.35cm, width=5.9cm, height=5.3cm, xlabel={time (s)}, ylabel={log-amplitude fit residual}, title={(c) residuals (detail)}, xmin=1.5, xmax=1.9, xtick={1.5,1.6,1.7,1.8,1.9}, ymin=-0.075, ymax=0.075, ytick={-0.06,-0.03,0,0.03,0.06}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2}]
+% Shape-preserving interpolation is a visual guide, not new simulated samples.
+\addplot[cB, line width=0.6pt] table[x=t, y=res_N] {../data/fig3_guides.dat};
+\addplot[cB, only marks, mark=*, mark size=0.75pt] table[x=t, y=res_N] {../data/fig3_areas.dat};
+\addplot[cA, line width=0.8pt] table[x=t, y=res_R] {../data/fig3_guides.dat};
+\addplot[cA, only marks, mark=*, mark size=0.55pt] table[x=t, y=res_R] {../data/fig3_areas.dat};
+\end{axis}
+\end{tikzpicture}
+\end{document}

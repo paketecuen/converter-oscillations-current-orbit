@@ -1,0 +1,13 @@
+E8 B replay: 26 cases x 5 readings match. Max errors: 5e-16 4.97e-14 4.44e-16
+Weak-grid figure: eight strengths regenerated from e8_synth.
+
+Six raw-record diagnostics:
+record             truth                      | rho_lock def_u/i | voltage clock                          Tv dsp |  rho_p coh100 frac_i1 frac_u1  slips | pvec class
+cont_wn200         LOSS(desync steady state)  |    0.973    0.85 | carrier-fallback(block-frequency-out-of-range) valid=1  0.000 |  0.042  0.042  0.973  0.044      0 | LOSS-OF-SYNC
+wV_0400            LOSS(desync steady state)  |    0.968    0.76 | carrier-fallback(block-frequency-out-of-range) valid=1  0.000 |  0.082  0.082  0.968  0.086      0 | LOSS-OF-SYNC
+e4x_Qmode_wP_200   LOSS(limiter)              |    0.860    1.66 | carrier-fallback(block-frequency-out-of-range) valid=1  0.000 |  0.039  0.043  0.861  0.048    122 | LOSS-OF-SYNC
+e4x_wV_0300        MOD (growing)              |    0.293    0.39 | ok valid=1                              0.005 |  0.154  0.194  0.296  0.930     12 | LOSS-OF-SYNC
+showcase30         MOD (PLL torus)            |    0.410    0.41 | ok valid=1                              0.007 |  0.287  0.295  0.411  0.929      0 | MOD-T
+cont_wn360         STABLE                     |    1.000    1.00 | ok valid=1                              0.000 |  0.999  1.000  1.000  1.000      0 | STABLE
+
+E8 replay PASSED. Frozen MATLAB sources unchanged.

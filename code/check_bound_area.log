@@ -1,0 +1,15 @@
+(1) bound: 1.6 million random pairs, violations 0; worst (L_N^2/|a-b|^2)/eta^2 PM = 0.9999, worst (L_T^2/|a-b|^2)/eta^2 AM = 0.9918 (both must stay <= 1)
+(2) block-wise clock:
+   1.5-2.5 s: sigma(area) 2.2517 1/s (res 0.079419) | sigma(norm) 2.2777 (res 0.08162) | det 1.0682 tr -1.8214 -> |mu| 1.0335 sigma 1.649 1/s, f_m 21.1 or 28.9 Hz | recurrence residual 27.864 %
+   2.0-3.0 s: sigma(area) 2.2821 1/s (res 0.050857) | sigma(norm) 2.2780 (res 0.06124) | det 1.0732 tr -1.8292 -> |mu| 1.0359 sigma 1.765 1/s, f_m 21.1 or 28.9 Hz | recurrence residual 25.048 %
+   2.5-3.5 s: sigma(area) 2.2807 1/s (res 0.047611) | sigma(norm) 2.2960 (res 0.05262) | det 1.0794 tr -1.8340 -> |mu| 1.0390 sigma 1.911 1/s, f_m 21.1 or 28.9 Hz | recurrence residual 21.203 %
+   3.0-4.0 s: sigma(area) 2.3019 1/s (res 0.065731) | sigma(norm) 2.3030 (res 0.04858) | det 1.0663 tr -1.8101 -> |mu| 1.0326 sigma 1.606 1/s, f_m 21.0 or 29.0 Hz | recurrence residual 15.296 %
+(2) fixed 20 ms:
+   1.5-2.5 s: sigma(area) 2.2925 1/s (res 0.000223) | sigma(norm) 2.2842 (res 0.03974) | det 1.0960 tr -1.8517 -> |mu| 1.0469 sigma 2.293 1/s, f_m 21.1 or 28.9 Hz | recurrence residual 0.101 %
+   2.0-3.0 s: sigma(area) 2.2928 1/s (res 0.000707) | sigma(norm) 2.2832 (res 0.03994) | det 1.0961 tr -1.8517 -> |mu| 1.0469 sigma 2.293 1/s, f_m 21.1 or 28.9 Hz | recurrence residual 0.320 %
+   2.5-3.5 s: sigma(area) 2.2940 1/s (res 0.002320) | sigma(norm) 2.2896 (res 0.03926) | det 1.0960 tr -1.8517 -> |mu| 1.0469 sigma 2.291 1/s, f_m 21.1 or 28.9 Hz | recurrence residual 0.999 %
+   3.0-4.0 s: sigma(area) 2.3086 1/s (res 0.008098) | sigma(norm) 2.3095 (res 0.03948) | det 1.0965 tr -1.8519 -> |mu| 1.0471 sigma 2.303 1/s, f_m 21.1 or 28.9 Hz | recurrence residual 3.201 %
+(2) sustained weak-grid record (10-12 s): det 0.9585 (|mu| 0.9790, sigma -1.060 1/s), tr -1.6406 -> f_m 20.4 or 29.6 Hz; recurrence residual 28.4 % (nonlinear limit cycle: the single-pair model is not expected to hold)
+(2) synthetic growing mode (sigma 2.3, 28 Hz, eps 0.28, harmonics, 80 dB): sigma(area) 2.300 (res 0.0003) | sigma(norm) 2.297 (res 0.0319)
+(2) synthetic growing mode (sigma 2.3, 28 Hz, eps 0.28, harmonics, 50 dB): sigma(area) 2.291 (res 0.0088) | sigma(norm) 2.297 (res 0.0327)
+(2) synthetic growing mode (sigma 2.3, 28 Hz, eps 0.28, harmonics, 40 dB): sigma(area) 2.221 (res 0.0342) | sigma(norm) 2.286 (res 0.0358)

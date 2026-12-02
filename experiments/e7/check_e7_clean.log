@@ -1,0 +1,19 @@
+AM f_m= 5 Hz: position spinor eps=0.000 psi=  0.0 | hodograph spinor eps=0.100 psi=  0.0 | f_m/f_1=0.100
+AM f_m=10 Hz: position spinor eps=0.000 psi=  0.0 | hodograph spinor eps=0.200 psi=  0.0 | f_m/f_1=0.200
+AM f_m=15 Hz: position spinor eps=0.000 psi=  0.0 | hodograph spinor eps=0.300 psi=  0.0 | f_m/f_1=0.300
+AM f_m=21 Hz: position spinor eps=0.001 psi=  0.0 | hodograph spinor eps=0.421 psi=  0.0 | f_m/f_1=0.420
+AM f_m=25 Hz: position spinor eps=0.001 psi=  0.0 | hodograph spinor eps=0.501 psi=  0.0 | f_m/f_1=0.500
+AM f_m=30 Hz: position spinor eps=0.001 psi=  0.0 | hodograph spinor eps=0.601 psi=  0.0 | f_m/f_1=0.600
+AM f_m=35 Hz: position spinor eps=0.001 psi=  0.0 | hodograph spinor eps=0.701 psi=  0.0 | f_m/f_1=0.700
+AM f_m=40 Hz: position spinor eps=0.001 psi=  0.0 | hodograph spinor eps=0.800 psi=  0.0 | f_m/f_1=0.800
+AM f_m=45 Hz: position spinor eps=0.001 psi=  0.0 | hodograph spinor eps=0.900 psi=  0.0 | f_m/f_1=0.900
+PM f_m= 5 Hz: position spinor eps=0.000 psi= 90.0 | hodograph spinor eps=0.099 psi= 90.0 | f_m/f_1=0.100
+PM f_m=10 Hz: position spinor eps=0.000 psi= 90.0 | hodograph spinor eps=0.199 psi= 90.0 | f_m/f_1=0.200
+PM f_m=15 Hz: position spinor eps=0.000 psi= 90.0 | hodograph spinor eps=0.300 psi= 90.0 | f_m/f_1=0.300
+PM f_m=21 Hz: position spinor eps=0.001 psi= 90.0 | hodograph spinor eps=0.421 psi= 90.0 | f_m/f_1=0.420
+PM f_m=25 Hz: position spinor eps=0.001 psi= 90.0 | hodograph spinor eps=0.502 psi= 90.0 | f_m/f_1=0.500
+PM f_m=30 Hz: position spinor eps=0.001 psi= 90.0 | hodograph spinor eps=0.602 psi= 90.0 | f_m/f_1=0.600
+PM f_m=35 Hz: position spinor eps=0.001 psi= 90.0 | hodograph spinor eps=0.701 psi= 90.0 | f_m/f_1=0.700
+PM f_m=40 Hz: position spinor eps=0.001 psi= 90.0 | hodograph spinor eps=0.801 psi= 90.0 | f_m/f_1=0.800
+PM f_m=45 Hz: position spinor eps=0.001 psi= 90.0 | hodograph spinor eps=0.902 psi= 90.0 | f_m/f_1=0.900
+fig6 done

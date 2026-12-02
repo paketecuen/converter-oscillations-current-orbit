@@ -1,0 +1,27 @@
+PWM candidates: power_PWMGenerator2Level | power_PWMGenerator2Level/PWM Generator (2-Level)
+reference block: spsPWMGenerator2LevelLib/PWM Generator (2-Level)
+   PWM mask ModulatorType    = Three-phase bridge (6 pulses) Generator type:  [popup(Single-phase half-bridge (2 pulses)|Single-phase full-bridge (4 pulses)|Single-phase full-bridge - Bipolar modulation (4 pulses)|Three-phase bridge (6 pulses))]
+   PWM mask ModulatorMode    = Unsynchronized               Mode of operation:  [popup(Synchronized|Unsynchronized)]
+   PWM mask Fc               = 33*50                         Frequency (Hz):  [edit]
+   PWM mask Pc               = 90                           Initial phase (degrees):  [edit]
+   PWM mask nF               = 27                           Switching ratio (carrier frequency / output frequency):  [edit]
+   PWM mask MinMax           = [ -1  1 ]                    Minimum and maximum values: [ Min Max ]  [edit]
+   PWM mask SamplingTechnique = Natural                      Sampling technique:  [popup(Natural|Asymmetrical regular (double edge)|Symmetrical regular (single edge))]
+   PWM mask ModulatingSignals = off                          Internal generation of reference signal  [checkbox]
+   PWM mask m                = 0.8                          Modulation index:  [edit]
+   PWM mask Freq             = 60                           Frequency (Hz):  [edit]
+   PWM mask Phase            = 0                            Phase (degrees):  [edit]
+   PWM mask Ts               = Ts                           Sample time (s):  [edit]
+   PWM mask ShowCarrierOutport = off                          Show measurement port  [checkbox]
+switched bridge wired (IGBT / Diodes + power_PWMGenerator2Level/PWM Generator (2-Level))
+Output_Delay set to 125e-6 (PWM half-carrier delay removed from the equivalent delay)
+   carrier Fc = 2000 Hz (mode Unsynchronized)
+[   235 s] swd_sync_stab360   Lg=0.5mH wn=360 wV=50 fpwm=2000 | P mean=0.200 std=0.112 | f 0.1918..1.7486 | |Ig|max=0.44 | 227 s sim
+   carrier Fc = 2030 Hz (mode Unsynchronized)
+[   463 s] swd_async_stab360  Lg=0.5mH wn=360 wV=50 fpwm=2030 | P mean=0.200 std=0.112 | f 0.2190..1.7637 | |Ig|max=0.42 | 229 s sim
+   carrier Fc = 2000 Hz (mode Unsynchronized)
+[   644 s] swd_sync_stabL03   Lg=0.3mH wn=240 wV=50 fpwm=2000 | P mean=0.200 std=0.096 | f 0.5547..1.4104 | |Ig|max=0.49 | 181 s sim
+   carrier Fc = 2000 Hz (mode Unsynchronized)
+[   790 s] swd_sync_stabwV30  Lg=0.5mH wn=240 wV=30 fpwm=2000 | P mean=0.200 std=0.112 | f 0.4394..1.4963 | |Ig|max=0.44 | 145 s sim
+GFL SWITCHED DONE in 790 s
+exit=0

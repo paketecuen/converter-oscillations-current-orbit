@@ -1,0 +1,14 @@
+% Common preamble of the pgfplots figures (standalone, compiled with lualatex). Fonts match IEEEtran (Times).
+\usepackage{newtxtext,newtxmath}
+\usepackage{bm}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepgfplotslibrary{fillbetween}
+\definecolor{cA}{rgb}{0,0.35,0.75}
+\definecolor{cB}{rgb}{0.85,0.33,0.1}
+\definecolor{cC}{rgb}{0.2,0.6,0.2}
+\definecolor{cD}{rgb}{0.5,0.2,0.6}
+\definecolor{cE}{rgb}{0.1,0.1,0.1}
+\pgfplotsset{every axis/.style={font=\footnotesize, tick label style={font=\scriptsize}, label style={font=\footnotesize}, title style={font=\footnotesize, yshift=-3pt}, grid=major, grid style={gray!22, line width=0.3pt}, axis line style={line width=0.4pt}, line width=0.6pt, legend style={font=\scriptsize, draw=none, fill=white, fill opacity=0.85, text opacity=1}, legend cell align=left, scaled ticks=false}}
+\pgfplotsset{cloud/.style={only marks, mark=*, mark size=0.28pt}}

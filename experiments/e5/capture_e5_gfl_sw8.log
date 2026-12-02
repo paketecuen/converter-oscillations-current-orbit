@@ -1,0 +1,31 @@
+PWM candidates: power_PWMGenerator2Level | power_PWMGenerator2Level/PWM Generator (2-Level)
+reference block: spsPWMGenerator2LevelLib/PWM Generator (2-Level)
+   PWM mask ModulatorType    = Three-phase bridge (6 pulses) Generator type:  [popup(Single-phase half-bridge (2 pulses)|Single-phase full-bridge (4 pulses)|Single-phase full-bridge - Bipolar modulation (4 pulses)|Three-phase bridge (6 pulses))]
+   PWM mask ModulatorMode    = Unsynchronized               Mode of operation:  [popup(Synchronized|Unsynchronized)]
+   PWM mask Fc               = 33*50                         Frequency (Hz):  [edit]
+   PWM mask Pc               = 90                           Initial phase (degrees):  [edit]
+   PWM mask nF               = 27                           Switching ratio (carrier frequency / output frequency):  [edit]
+   PWM mask MinMax           = [ -1  1 ]                    Minimum and maximum values: [ Min Max ]  [edit]
+   PWM mask SamplingTechnique = Natural                      Sampling technique:  [popup(Natural|Asymmetrical regular (double edge)|Symmetrical regular (single edge))]
+   PWM mask ModulatingSignals = off                          Internal generation of reference signal  [checkbox]
+   PWM mask m                = 0.8                          Modulation index:  [edit]
+   PWM mask Freq             = 60                           Frequency (Hz):  [edit]
+   PWM mask Phase            = 0                            Phase (degrees):  [edit]
+   PWM mask Ts               = Ts                           Sample time (s):  [edit]
+   PWM mask ShowCarrierOutport = off                          Show measurement port  [checkbox]
+regular sampling: 2 ZOH blocks at 250 us on the control inputs, PWM double-edge regular sampling
+switched bridge wired (IGBT / Diodes + power_PWMGenerator2Level/PWM Generator (2-Level))
+Output_Delay set to 1e-6 (sampling + PWM delays are explicit now)
+   carrier Fc = 2000 Hz (mode Unsynchronized)
+[Warning: The specified delay time for 'GFL_test/Mean Model 2-Level
+L-filter/Transport Delay1' is smaller than the step size of the fixed-step
+solver. This may cause simulation results to be inaccurate. Consider decreasing
+the step size of the solver to improve accuracy] 
+[> In capture_e5_gfl_sw8/run1 (line 95)
+[   319 s] swz_sync_stable    Lg=0.5mH wn=240 wV=50 fpwm=2000 | P mean=0.016 std=1.927 | f 3.6428..9.9546 | |Ig|max=4.46 | 309 s sim
+   carrier Fc = 2000 Hz (mode Unsynchronized)
+[Warning: The specified delay time for 'GFL_test/Mean Model 2-Level
+L-filter/Transport Delay1' is smaller than the step size of the fixed-step
+solver. This may cause simulation results to be inaccurate. Consider decreasing
+the step size of the solver to improve accuracy] 
+[> In capture_e5_gfl_sw8/run1 (line 95)

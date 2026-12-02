@@ -1,0 +1,15 @@
+\documentclass[border=1pt]{standalone}
+\input{common}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[name=a, width=8.6cm, height=5.4cm, xlabel={$\omega_{n,\mathrm{PLL}}$ (rad/s)}, ylabel={standard deviation of $P$ (pu)}, title={(a) continuation at $L_g=0.8$ mH}, xmin=200, xmax=370, ymin=-0.01, ymax=0.22, ytick={0,0.05,0.1,0.15,0.2}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2}, legend pos=south west]
+\addplot[cA, mark=*, mark size=1.6pt] table[x=wn, y=A] {../data/figS4_cont.dat}; \addlegendentry{from the equilibrium}
+\addplot[cB, dashed, mark=square*, mark size=1.6pt] table[x=wn, y=A] {../data/figS4_hyst.dat}; \addlegendentry{from the oscillating state at 320 rad/s}
+\node[font=\scriptsize, anchor=north west] at (axis cs:226,0.215) {loss of synchronism below 220 rad/s};
+\end{axis}
+\begin{axis}[name=b, at={(a.east)}, anchor=west, xshift=1.5cm, width=8.6cm, height=5.4cm, xlabel={$t$ (s)}, ylabel={$P$ (pu)}, title={(b) the same operating point without the synchronization loop}, xmin=0, xmax=4, ymin=-0.1, ymax=0.68, legend style={at={(0.5,0.97)}, anchor=north}, legend columns=2]
+\addplot[cA, line width=0.4pt] table[x=t, y=P_pll] {../data/figS4_P.dat}; \addlegendentry{SRF-PLL}
+\addplot[cB, line width=0.6pt] table[x=t, y=P_ideal] {../data/figS4_P.dat}; \addlegendentry{instantaneous voltage angle}
+\end{axis}
+\end{tikzpicture}
+\end{document}

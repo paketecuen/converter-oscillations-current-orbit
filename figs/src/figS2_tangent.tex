@@ -1,0 +1,18 @@
+\documentclass[border=1pt]{standalone}
+\input{common}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[name=a, width=8.6cm, height=5.4cm, xlabel={growth per turn (log ratio)}, ylabel={advance per turn (rad)}, title={(a) pure AM, depth 0.1, 21 Hz: the two loops}, xmin=-0.25, xmax=0.25, ymin=-0.13, ymax=0.13, legend pos=north west, legend image post style={mark size=1.4pt}, yticklabel style={/pgf/number format/fixed}]
+\addplot[cloud, cA] table[x=x, y=y] {../data/figS2_pos.dat}; \addlegendentry{position vector}
+\addplot[cloud, cB] table[x=x, y=y] {../data/figS2_hod.dat}; \addlegendentry{tangent (hodograph)}
+\end{axis}
+\begin{axis}[name=b, at={(a.east)}, anchor=west, xshift=1.5cm, width=8.6cm, height=5.4cm, xlabel={$f_m$ (Hz)}, ylabel={axis ratio $\varepsilon$ of the loop}, title={(b) axis ratio of pure modulations}, xmin=0, xmax=50, ymin=0, ymax=1, legend pos=north west]
+\addplot[cE] table[x=fm, y=law] {../data/figS2_ratio.dat}; \addlegendentry{$f_m/f_1$}
+\addplot[only marks, mark=*, mark size=1.7pt, cB] table[x=fm, y=hod_AM] {../data/figS2_ratio.dat}; \addlegendentry{tangent, AM}
+\addplot[only marks, mark=square, mark size=1.7pt, cB] table[x=fm, y=hod_PM] {../data/figS2_ratio.dat}; \addlegendentry{tangent, PM}
+\addplot[only marks, mark=*, mark size=1.7pt, cA] table[x=fm, y=pos_AM] {../data/figS2_ratio.dat}; \addlegendentry{position, AM}
+\addplot[only marks, mark=square, mark size=1.7pt, cA] table[x=fm, y=pos_PM] {../data/figS2_ratio.dat}; \addlegendentry{position, PM}
+\addplot[gray, dotted, line width=0.6pt] coordinates {(0,0.7) (50,0.7)}; \addlegendentry{abstention threshold}
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,100 @@
+
+==== E8-D run: 40 held-out records, orbit readings (current / per-phase power vector / voltage frame / product / quotient) ====
+  [    18 s] gfl_col_L05_wn240_wV380          LOSS-OF-SYNC  rows so far 448
+  [    31 s] gfl_col_L08_wn200_P05            LOSS-OF-SYNC  rows so far 896
+  [    45 s] gfl_col_L09_wn240_P02            LOSS-OF-SYNC  rows so far 1344
+  [    58 s] gfl_col_L10_wn300_P02            LOSS-OF-SYNC  rows so far 1792
+  [    77 s] gfl_osc_L05_wn240_wV270          MOD           rows so far 2520
+  [    94 s] gfl_osc_L05_wn240_wV290_P05      LOSS-OF-SYNC  rows so far 3248
+  [   108 s] gfl_osc_L075_wn230_P02           MOD           rows so far 3976
+  [   125 s] gfl_osc_L085_wn280_P02           LOSS-OF-SYNC  rows so far 4704
+  [   141 s] gfl_osc_L08_wn260_P05            LOSS-OF-SYNC  rows so far 5432
+  [   155 s] gfl_osc_L09_wn360_P02            MOD           rows so far 6160
+  [   162 s] gfl_stab_L04_wn180_P05           STABLE        rows so far 6552
+  [   169 s] gfl_stab_L05_wn240_wV150         STABLE        rows so far 6944
+  [   177 s] gfl_stab_L05_wn300_P05           STABLE        rows so far 7336
+  [   185 s] gfl_stab_L06_wn240_P08           MOD           rows so far 7728
+  [   192 s] gfl_stab_L07_wn360_P02           STABLE        rows so far 8120
+  [   198 s] gfmcc_avg_wn3000                 STABLE        rows so far 8400
+  [   204 s] gfmcc_avg_wn4000                 RESONANCE     rows so far 8680
+  [   210 s] gfmcc_avg_wn6500                 RESONANCE     rows so far 8960
+  [   216 s] gfmcc_avg_wn9000                 RESONANCE     rows so far 9240
+  [   221 s] gfmcc_det_wn3000_async           STABLE        rows so far 9520
+  [   228 s] gfmcc_det_wn4000_sync            RESONANCE     rows so far 9800
+  [   234 s] gfmcc_det_wn6500_sync            RESONANCE     rows so far 10080
+  [   241 s] gfmcc_det_wn9000_async           RESONANCE     rows so far 10360
+  [   248 s] gfml_A_SCR0.55                   LOSS-OF-SYNC  rows so far 10752
+  [   257 s] gfml_A_SCR0.70                   STABLE        rows so far 11144
+  [   264 s] gfml_A_SCR0.80                   STABLE        rows so far 11536
+  [   272 s] gfml_A_SCR2.00                   STABLE        rows so far 11928
+  [   277 s] gfml_B_th0.7                     STABLE        rows so far 12208
+  [   282 s] gfml_B_th1.1                     STABLE        rows so far 12488
+  [   288 s] gfml_B_th1.5                     STABLE        rows so far 12768
+  [   297 s] gfml_E_A_SCR0.50                 LOSS-OF-SYNC  rows so far 13216
+  [   306 s] gfml_E_A_SCR0.55                 LOSS-OF-SYNC  rows so far 13664
+  [   317 s] gfml_E_A_SCR0.60                 LOSS-OF-SYNC  rows so far 14112
+  [   326 s] gfml_E_A_SCR0.70                 STABLE        rows so far 14560
+  [   337 s] gfml_E_A_SCR1.00                 STABLE        rows so far 15008
+  [   346 s] gfml_E_A_SCR1.50                 STABLE        rows so far 15456
+  [   356 s] gfml_E_B_th0.5                   STABLE        rows so far 15904
+  [   365 s] gfml_E_B_th0.9                   STABLE        rows so far 16352
+  [   373 s] gfml_E_B_th1.3                   STABLE        rows so far 16800
+  [   382 s] gfml_E_B_th1.6                   STABLE        rows so far 17248
+==== E8-D run done: 40 records, 17248 rows, 383 s ====
+window truth: 3360 STABLE, 2576 MOD, 1680 RESONANCE, 5320 LOSS-OF-SYNC, 4312 TRANSIENT (excluded) rows
+
+==== E6 scoring: 38 records (13 calibration, 25 test), 12936 rows ====
+calibration records: gfl_col_L05_wn240_wV380, gfl_col_L10_wn300_P02, gfl_osc_L075_wn230_P02, gfl_osc_L09_wn360_P02, gfl_stab_L05_wn300_P05, gfmcc_avg_wn3000, gfmcc_avg_wn9000, gfmcc_det_wn6500_sync, gfml_A_SCR0.70, gfml_B_th0.7, gfml_E_A_SCR0.60, gfml_E_A_SCR1.50, gfml_E_B_th1.3
+
+method      frozen abs   cal gate
+adm             0.0150     0.0109
+cur_only        0.0150     0.0174
+geo_v5          0.0150     0.0174
+geo_v5_vi       0.0150     0.0109
+pow             0.0150     0.0109
+pq_raw          0.0150     0.0729
+pvec            0.0150     0.0205
+vfc             0.0150     0.0096
+
+==== test split, class_l (frozen rule + latch) ====
+method        STB   MOD   RES   LOS | balAcc |  abst | per regime: clean noise distortion dist+freq gain
+adm          1.00  1.00  1.00  0.26 |  0.816 |  0.00 |  0.65  0.66  0.65  0.65  0.65 
+cur_only     0.92  1.00  1.00  0.00 |  0.731 |  0.08 |  0.57  0.57  0.58  0.50  0.57 
+geo_v5       0.92  1.00  1.00  0.26 |  0.797 |  0.01 |  0.65  0.65  0.66  0.59  0.65 
+geo_v5_vi    0.99  1.00  1.00  0.26 |  0.814 |  0.00 |  0.65  0.65  0.65  0.65  0.65 
+pow          1.00  1.00  1.00  0.26 |  0.816 |  0.00 |  0.65  0.66  0.65  0.65  0.65 
+pq_raw       0.53  1.00  1.00  0.00 |  0.632 |  0.00 |  0.51  0.51  0.26  0.26  0.49 
+pvec         0.92  0.67  0.94  0.90 |  0.857 |  0.00 |  0.90  0.91  0.90  0.82  0.90 
+vfc          1.00  1.00  1.00  0.26 |  0.816 |  0.01 |  0.65  0.66  0.65  0.65  0.65 
+
+==== test split, class_c (per-method gate at 5 % false alarm + latch) ====
+method        STB   MOD   RES   LOS | balAcc |  abst | per regime: clean noise distortion dist+freq gain
+adm          0.92  1.00  1.00  0.26 |  0.795 |  0.01 |  0.64  0.60  0.64  0.64  0.64 
+cur_only     0.93  1.00  1.00  0.00 |  0.733 |  0.08 |  0.57  0.57  0.58  0.51  0.57 
+geo_v5       0.93  1.00  1.00  0.26 |  0.799 |  0.01 |  0.65  0.65  0.66  0.60  0.65 
+geo_v5_vi    0.90  1.00  1.00  0.26 |  0.791 |  0.00 |  0.64  0.59  0.64  0.64  0.64 
+pow          0.90  1.00  1.00  0.26 |  0.791 |  0.00 |  0.64  0.59  0.64  0.64  0.64 
+pq_raw       0.97  1.00  1.00  0.00 |  0.742 |  0.00 |  0.53  0.53  0.51  0.51  0.53 
+pvec         0.94  0.67  0.94  0.90 |  0.860 |  0.00 |  0.90  0.91  0.90  0.83  0.90 
+vfc          0.91  1.00  1.00  0.26 |  0.793 |  0.01 |  0.63  0.62  0.63  0.63  0.63 
+
+==== paired difference (correct geo - correct comparator) per window, calibrated classes, test split; 95 % CI by record bootstrap ====
+comparator        n    diff             95% CI | per regime diff: clean noise distortion dist+freq gain
+adm            1078  +0.006 [-0.011, +0.029] | +0.013 +0.052 +0.013 -0.049 +0.013 
+            per-regime 95% CI: [+0.000,+0.033] [+0.022,+0.093] [+0.000,+0.034] [-0.095,-0.016] [+0.000,+0.033] 
+cur_only       1078  +0.123 [+0.020, +0.239] | +0.123 +0.123 +0.123 +0.123 +0.123 
+            per-regime 95% CI: [+0.019,+0.247] [+0.021,+0.244] [+0.020,+0.241] [+0.021,+0.246] [+0.019,+0.249] 
+pow            1078  +0.008 [-0.007, +0.028] | +0.013 +0.065 +0.006 -0.052 +0.013 
+            per-regime 95% CI: [+0.000,+0.033] [+0.029,+0.114] [+0.000,+0.022] [-0.097,-0.019] [+0.000,+0.033] 
+pq_raw         1078  +0.114 [+0.004, +0.235] | +0.123 +0.123 +0.143 +0.081 +0.123 
+            per-regime 95% CI: [+0.019,+0.247] [+0.021,+0.244] [+0.031,+0.265] [-0.045,+0.217] [+0.019,+0.249] 
+pvec           1078  -0.249 [-0.491, -0.003] | -0.253 -0.253 -0.240 -0.244 -0.253 
+            per-regime 95% CI: [-0.491,-0.027] [-0.490,-0.016] [-0.486,+0.008] [-0.497,+0.010] [-0.482,-0.008] 
+vfc            1078  +0.008 [-0.017, +0.041] | +0.019 +0.042 +0.019 -0.042 +0.019 
+            per-regime 95% CI: [+0.000,+0.051] [+0.012,+0.085] [+0.000,+0.053] [-0.093,-0.003] [+0.000,+0.052] 
+
+==== gate (declared in synthesis 21 section 2) ====
+balanced accuracy (calibrated, test): geo_v5 0.799 ; strongest comparator pvec 0.860 ; difference -6.1 pp
+Tier 2 (>= 20 pp at matched false alarm): not reached
+Tier 1 (material advantage in a pre-declared regime with CI excluding 0, no regime clearly lost): see the paired table above, regimes distortion+frequency and noise.
+exit=0

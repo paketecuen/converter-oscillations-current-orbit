@@ -1,0 +1,28 @@
+defaults: wn_PLL=50 w_V=50 w_P=5 Lg=0.5e-3
+[   107 s] showcase30     Lg=0.8mH wn=240 wV=  50 wP=  5 | P mean=0.199 std=0.171 | f min=0.843 max=1.107 | |Ig|max=0.92 pu | 107 s sim
+[   143 s] cont_wn200     Lg=0.8mH wn=200 wV=  50 wP=  5 | P mean=-0.043 std=1.464 | f min=5.549 max=7.332 | |Ig|max=2.73 pu | 36 s sim
+[   177 s] cont_wn220     Lg=0.8mH wn=220 wV=  50 wP=  5 | P mean=0.201 std=0.190 | f min=0.842 max=1.101 | |Ig|max=1.00 pu | 35 s sim
+[   214 s] cont_wn260     Lg=0.8mH wn=260 wV=  50 wP=  5 | P mean=0.200 std=0.163 | f min=0.840 max=1.113 | |Ig|max=0.89 pu | 36 s sim
+[   251 s] cont_wn280     Lg=0.8mH wn=280 wV=  50 wP=  5 | P mean=0.200 std=0.158 | f min=0.836 max=1.117 | |Ig|max=0.85 pu | 38 s sim
+[   287 s] cont_wn300     Lg=0.8mH wn=300 wV=  50 wP=  5 | P mean=0.200 std=0.153 | f min=0.834 max=1.121 | |Ig|max=0.82 pu | 36 s sim
+[   325 s] cont_wn320     Lg=0.8mH wn=320 wV=  50 wP=  5 | P mean=0.200 std=0.149 | f min=0.833 max=1.124 | |Ig|max=0.79 pu | 38 s sim
+[   364 s] cont_wn340     Lg=0.8mH wn=340 wV=  50 wP=  5 | P mean=0.200 std=0.011 | f min=0.989 max=1.010 | |Ig|max=0.31 pu | 39 s sim
+[   394 s] cont_wn360     Lg=0.8mH wn=360 wV=  50 wP=  5 | P mean=0.200 std=0.000 | f min=1.000 max=1.000 | |Ig|max=0.28 pu | 30 s sim
+[   408 s] wV_0100        Lg=0.5mH wn=240 wV= 100 wP=  5 | P mean=0.200 std=0.000 | f min=1.000 max=1.000 | |Ig|max=0.28 pu | 15 s sim
+[   423 s] wV_0200        Lg=0.5mH wn=240 wV= 200 wP=  5 | P mean=0.200 std=0.000 | f min=1.000 max=1.000 | |Ig|max=0.28 pu | 15 s sim
+[   438 s] wV_0400        Lg=0.5mH wn=240 wV= 400 wP=  5 | P mean=-0.113 std=1.875 | f min=4.460 max=6.465 | |Ig|max=4.07 pu | 15 s sim
+[   453 s] wV_0800        Lg=0.5mH wn=240 wV= 800 wP=  5 | P mean=-0.089 std=1.893 | f min=3.591 max=5.264 | |Ig|max=4.28 pu | 15 s sim
+[   467 s] wV_1600        Lg=0.5mH wn=240 wV=1600 wP=  5 | P mean=-0.080 std=1.900 | f min=3.289 max=4.827 | |Ig|max=4.38 pu | 14 s sim
+[   482 s] wP_020         Lg=0.5mH wn=240 wV=  50 wP= 20 | P mean=0.200 std=0.000 | f min=1.000 max=1.000 | |Ig|max=0.28 pu | 15 s sim
+[   497 s] wP_050         Lg=0.5mH wn=240 wV=  50 wP= 50 | P mean=0.200 std=0.000 | f min=1.000 max=1.000 | |Ig|max=0.28 pu | 14 s sim
+[   511 s] wP_100         Lg=0.5mH wn=240 wV=  50 wP=100 | P mean=0.200 std=0.000 | f min=1.000 max=1.000 | |Ig|max=0.28 pu | 15 s sim
+[   526 s] wP_200         Lg=0.5mH wn=240 wV=  50 wP=200 | P mean=0.200 std=0.000 | f min=1.000 max=1.000 | |Ig|max=0.28 pu | 14 s sim
+ALL DONE in 526 s
+{Index exceeds the number of array elements. Index must not exceed 0.
+
+Error in capture_e3_oracle (line 28)
+pic = find_system(pll, 'SearchDepth', 1, 'BlockType', 'SubSystem', 'Name', 'PI PLL controller'); pic = pic{1};
+} 
+[Warning: Cannot close the model 'GFL_test' because it has been changed. Use the
+command 'save_system' to first save the model] 
+exit=1

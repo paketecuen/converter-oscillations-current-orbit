@@ -1,0 +1,132 @@
+{
+  "max_algebra_errors": {
+    "power_plane": 8.95090418262362e-16,
+    "normal_component": 8.881784197001252e-16,
+    "p_spinor": 5.9580819677934555e-15,
+    "M_spinor": 2.8435583831733384e-15,
+    "Y_spinor": 4.440892098500626e-15,
+    "V_spinor": 2.2236698880135608e-15,
+    "common_rotation": 1.6011864169946884e-15,
+    "zero_sequence_correction": 1.0053497077208614e-15
+  },
+  "common_clock_clean_current_error": 0.0,
+  "coherence_nonfactorization": {
+    "rho_i": 0.7071067811865475,
+    "rho_u": 0.7071067811865475,
+    "rho_p": 0.8164965809277261,
+    "product": 0.4999999999999999
+  },
+  "coherence_counterexample": {
+    "rho_i": 2.6884026025039917e-17,
+    "rho_u": 2.8957461903810945e-17,
+    "rho_p": 1.0
+  },
+  "noise_gains": {
+    "V": 1.2246072167367306,
+    "M": 1.4134384710763748,
+    "Y": 1.4147453006532185
+  },
+  "ideal_laws": {
+    "current": {
+      "current": 4.107764413259275e-14,
+      "product": 0.13672085122124644,
+      "admittance": 0.13712614607382204,
+      "voltage_frame": 1.7005143081126245e-16
+    },
+    "admittance": {
+      "current": 0.13672085122124641,
+      "product": 0.27009809561984005,
+      "admittance": 1.622660782274481e-16,
+      "voltage_frame": 0.13672085122124641
+    },
+    "product": {
+      "current": 0.13712614607382204,
+      "product": 1.6376436841131569e-16,
+      "admittance": 0.2716641489405734,
+      "voltage_frame": 0.13712614607382204
+    }
+  },
+  "nominal_clock_records": [
+    {
+      "record": "cont_wn200",
+      "start_s": 6,
+      "rho_i_50": 0.9727333892918638,
+      "rho_u_50": 0.043894320230395426,
+      "rho_p_100": 0.042478273292937505,
+      "rho_product": 0.042697470888374965,
+      "voltage_zero_sequence_rms": 1.0148189458297533e-15,
+      "sha256": "f55291b154ae4946af3869a1333a1a2a80ce9258e62c8ea51020c64456da634c"
+    },
+    {
+      "record": "wV_0400",
+      "start_s": 2,
+      "rho_i_50": 0.9683974537245434,
+      "rho_u_50": 0.08581095518458583,
+      "rho_p_100": 0.08216943386071277,
+      "rho_product": 0.08309911050242383,
+      "voltage_zero_sequence_rms": 7.065291686022442e-16,
+      "sha256": "16a08b2df705cf0afa53772f8f0112c1f315087ddcde2618828c91ceba726e29"
+    },
+    {
+      "record": "e4x_Qmode_wP_200",
+      "start_s": 2,
+      "rho_i_50": 0.8605994282949578,
+      "rho_u_50": 0.04819995771354134,
+      "rho_p_100": 0.04285813812211994,
+      "rho_product": 0.041480856052114816,
+      "voltage_zero_sequence_rms": 1.2054204340697047e-15,
+      "sha256": "fc52f95f53a27a93a2d7e72d3cc745d1c6b63b4f35ad8041fbee91bb32375c09"
+    },
+    {
+      "record": "e4x_wV_0300",
+      "start_s": 1,
+      "rho_i_50": 0.2955812010268424,
+      "rho_u_50": 0.9296801031445389,
+      "rho_p_100": 0.19374614400638016,
+      "rho_product": 0.2747959614582215,
+      "voltage_zero_sequence_rms": 2.5625482806421708e-16,
+      "sha256": "e3f56c83c545f4b6cf71912a3dc395209c31a8ebb1d2f9b84635110455baeb5f"
+    },
+    {
+      "record": "showcase30",
+      "start_s": 10,
+      "rho_i_50": 0.4109767592908733,
+      "rho_u_50": 0.9291719849352957,
+      "rho_p_100": 0.29505907246947877,
+      "rho_product": 0.381868091192576,
+      "voltage_zero_sequence_rms": 2.5259372881562677e-16,
+      "sha256": "ede873ff8830c5fdb609e344221febbf39275262e805ff9ef9e5d4b083d82661"
+    },
+    {
+      "record": "cont_wn360",
+      "start_s": 6,
+      "rho_i_50": 0.999999999847093,
+      "rho_u_50": 0.9999999999942563,
+      "rho_p_100": 0.99999999984042,
+      "rho_product": 0.9999999998413492,
+      "voltage_zero_sequence_rms": 2.453249912694893e-16,
+      "sha256": "e751b8ea802cf643b960e4d4cb1fb61782709f3a225aff7371a707c16a607ebe"
+    }
+  ],
+  "figure_data": [
+    {
+      "row": 1,
+      "current": 0.00397622535797801,
+      "quotient": 0.136974401135163,
+      "product": 0.136266929361487
+    },
+    {
+      "row": 2,
+      "current": 0.136384147466915,
+      "quotient": 0.00729075598231206,
+      "product": 0.268957635916465
+    },
+    {
+      "row": 3,
+      "current": 0.1367556139326,
+      "quotient": 0.271230125952493,
+      "product": 0.00845062061435148
+    }
+  ],
+  "figure_source_sha256": "0bd0f9126707db79620f790f8188ad65985ebbda3e247fce97fd3de3a9786ece"
+}

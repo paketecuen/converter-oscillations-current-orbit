@@ -1,0 +1,12 @@
+[    99 s] gfml_E_A_SCR0.50             LOSS-OF-SYNC  P=0.129 std=0.3262 fdev=0.270 Igmax=0.92  CHECK
+[   126 s] gfml_E_A_SCR0.55             LOSS-OF-SYNC  P=0.120 std=0.3551 fdev=0.274 Igmax=1.02  CHECK
+[   153 s] gfml_E_A_SCR0.60             LOSS-OF-SYNC  P=0.145 std=0.3853 fdev=0.277 Igmax=1.03  CHECK
+[   178 s] gfml_E_A_SCR0.70             STABLE        P=0.697 std=0.0443 fdev=0.375 Igmax=0.98  CHECK
+[   205 s] gfml_E_A_SCR1.00             STABLE        P=0.698 std=0.0130 fdev=0.375 Igmax=0.78  CHECK
+[   231 s] gfml_E_A_SCR1.50             STABLE        P=0.701 std=0.0031 fdev=0.375 Igmax=0.75  CHECK
+[   258 s] gfml_E_B_th0.5               STABLE        P=0.503 std=0.0074 fdev=0.375 Igmax=0.53  CHECK
+[   285 s] gfml_E_B_th0.9               STABLE        P=0.505 std=0.0133 fdev=0.375 Igmax=0.54  CHECK
+[   314 s] gfml_E_B_th1.3               STABLE        P=0.507 std=0.0174 fdev=0.375 Igmax=0.55  CHECK
+[   342 s] gfml_E_B_th1.6               LOSS-OF-SYNC  P=0.507 std=0.0174 fdev=0.375 Igmax=0.55  CHECK
+E6B CAPTURE DONE in 343 s
+exit=0

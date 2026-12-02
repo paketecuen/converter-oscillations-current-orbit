@@ -1,0 +1,25 @@
+\documentclass[border=1pt]{standalone}
+\input{common}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=8.55cm,height=5.25cm,
+ ybar,bar width=8pt,ymode=log,log origin=infty,ymin=0.002,ymax=0.55,
+ xmin=0.5,xmax=3.5,xtick={1,2,3},
+ xticklabels={periodic current,constant $\bm{Y}$,constant $\bm{M}$},
+ x tick label style={font=\scriptsize,align=center},
+ xlabel={imposed terminal law},ylabel={chord defect $\delta$},
+ ytick={0.003,0.01,0.03,0.1,0.3},
+ yticklabels={0.003,0.01,0.03,0.1,0.3},
+ legend style={at={(0.5,1.02)},anchor=south,legend columns=3,draw=none,font=\scriptsize},
+ grid=major]
+\addplot[fill=cE!65,draw=cE!65] table[x=row,y=current] {../data/fig4_invariants.dat};
+\addlegendentry{$\bm{i}$}
+\addplot[fill=cA!80,draw=cA!80] table[x=row,y=quotient] {../data/fig4_invariants.dat};
+\addlegendentry{$\bm{Y}=\bm{u}^{-1}\bm{i}$}
+\addplot[fill=cB!85,draw=cB!85] table[x=row,y=product] {../data/fig4_invariants.dat};
+\addlegendentry{$\bm{M}=\bm{u}\bm{i}$}
+\draw[dashed,gray!80] (axis cs:0.5,0.015) -- (axis cs:3.5,0.015);
+\node[font=\scriptsize,anchor=south east,fill=white,inner sep=1pt] at (axis cs:3.48,0.015) {gate};
+\end{axis}
+\end{tikzpicture}
+\end{document}

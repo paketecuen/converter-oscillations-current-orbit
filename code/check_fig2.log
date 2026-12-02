@@ -1,0 +1,16 @@
+
+== window 10-11.5 s ==
+clean z              min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.0108
+distorted z          min in 30-70 ms: tau 46.9 ms, theta +123 deg, r = 0.0524
+D_T z (two-stage)    min in 30-70 ms: tau 47.1 ms, theta +127 deg, r = 0.1276
+D_T z of clean       min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.1264
+geo_v5 clean: MOD-T psi 83.9 eps 0.28 tau 47.2 th +130 r 0.011 tau2 47.2 th2 +130 r2 0.117
+geo_v5 distorted: MOD-T psi 84.0 eps 0.29 tau 46.9 th +123 r 0.052 tau2 47.1 th2 +128 r2 0.119 defect 1.731
+
+== window 10-20 s ==
+clean z              min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.0108
+distorted z          min in 30-70 ms: tau 46.9 ms, theta +123 deg, r = 0.0526
+D_T z (two-stage)    min in 30-70 ms: tau 47.1 ms, theta +127 deg, r = 0.0649
+D_T z of clean       min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.0621
+geo_v5 clean: MOD-T psi 83.9 eps 0.28 tau 47.2 th +130 r 0.011 tau2 47.2 th2 +130 r2 0.058
+geo_v5 distorted: MOD-T psi 83.9 eps 0.29 tau 46.9 th +123 r 0.053 tau2 47.2 th2 +130 r2 0.045 defect 1.740

@@ -1,0 +1,26 @@
+{
+  "title": "Geometric Analysis of Converter-Driven Oscillations From the Three-Phase Current Orbit: Code, Data and Figure Sources",
+  "upload_type": "software",
+  "description": "<p>MATLAB and Python code, simulation records, scoring tables, plotted data and figure sources for the manuscript <em>Geometric Analysis of Converter-Driven Oscillations From the Three-Phase Current Orbit</em>, by F. G. Montoya, A. Alcayde, F. M. Arrabal-Campos, S. Sánchez Acevedo and J. Ventura.</p>",
+  "creators": [
+    {"name": "Montoya, Francisco G.", "affiliation": "Universidad de Almería"},
+    {"name": "Alcayde, Alfredo", "affiliation": "Universidad de Almería"},
+    {"name": "Arrabal-Campos, Francisco M.", "affiliation": "Universidad de Almería"},
+    {"name": "Sánchez Acevedo, Santiago", "affiliation": "SINTEF Energy Research"},
+    {"name": "Ventura, Jorge", "affiliation": "Universidad de Almería"}
+  ],
+  "keywords": [
+    "converter oscillations",
+    "subsynchronous oscillations",
+    "inverter-based resources",
+    "geometric algebra",
+    "current orbit",
+    "polarization",
+    "relative periodic orbit",
+    "modal identification"
+  ],
+  "license": "mit",
+  "notes": "Licenses by component: code and figure sources under the MIT License; records, plotted data and tables under CC BY 4.0.",
+  "access_right": "open",
+  "language": "eng"
+}

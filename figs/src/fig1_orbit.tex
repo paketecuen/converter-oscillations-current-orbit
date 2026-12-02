@@ -1,0 +1,40 @@
+\documentclass[border=1pt]{standalone}
+\input{common}
+\begin{document}
+\begin{tikzpicture}
+% ---- (a) three turns of the orbit with the two vectors, the chord and the oriented area ----
+\begin{axis}[name=a, width=5.9cm, height=5.3cm, axis equal image, xlabel={$i_1$ (pu)}, ylabel={$i_2$ (pu)}, title={(a) PCC current orbit, three turns}, xmin=-1.45, xmax=1.45, ymin=-1.45, ymax=1.45, xtick={-1,0,1}, ytick={-1,0,1}]
+\addplot[cA, line width=0.5pt] table[x=x, y=y] {../data/fig1_orbit.dat};
+\pgfplotstableread{../data/fig1_points.dat}\pts
+\pgfplotstablegetelem{0}{x}\of\pts \let\xa\pgfplotsretval \pgfplotstablegetelem{0}{y}\of\pts \let\ya\pgfplotsretval
+\pgfplotstablegetelem{1}{x}\of\pts \let\xb\pgfplotsretval \pgfplotstablegetelem{1}{y}\of\pts \let\yb\pgfplotsretval
+\fill[cE, opacity=0.08] (axis cs:0,0) -- (axis cs:\xb,\yb) -- (axis cs:\xa,\ya) -- cycle;
+\draw[cB, line width=0.7pt] (axis cs:0,0) -- (axis cs:\xa,\ya);
+\draw[cC, line width=0.7pt] (axis cs:0,0) -- (axis cs:\xb,\yb);
+\draw[cE, dashed, line width=0.6pt] (axis cs:\xb,\yb) -- (axis cs:\xa,\ya);
+\addplot[only marks, mark=*, mark size=1.6pt, cB] coordinates {(\xa,\ya)};
+\addplot[only marks, mark=square*, mark size=1.6pt, cC] coordinates {(\xb,\yb)};
+\node[font=\scriptsize, anchor=south west] at (axis cs:\xa,\ya) {$\bm{i}(t)$};
+\node[font=\scriptsize, anchor=north west] at (axis cs:\xb,\yb) {$\bm{i}(t-T)$};
+\node[font=\scriptsize, anchor=west] at (axis cs:{(\xa+\xb)/2+0.03},{(\ya+\yb)/2}) {$\bm{d}_T$};
+% Mark the angle at the electrical origin; its label clears both vectors and the chord.
+\pgfmathsetmacro{\angleStart}{atan2(\yb,\xb)}
+\pgfmathsetmacro{\angleEnd}{atan2(\ya,\xa)}
+\addplot[cE, line width=0.5pt, domain=\angleStart:\angleEnd, samples=35, -{Stealth[length=2pt]}] ({0.12*cos(x)},{0.12*sin(x)});
+\node[font=\scriptsize, inner sep=0.4pt] at (axis cs:-0.20,-0.27) {$\Delta\varphi$};
+\end{axis}
+% ---- (b) synthetic AM and PM clouds ----
+\begin{axis}[name=b, axis equal image, at={(a.east)}, anchor=west, xshift=1.35cm, width=5.9cm, height=5.3cm, xlabel={$\ln\!\big(i(t)/i(t-T)\big)$}, ylabel={$\Delta\varphi$ per turn (rad)}, title={(b) synthetic AM and PM, depth 0.28}, xmin=-0.72, xmax=0.72, ymin=-0.72, ymax=0.72, xtick={-0.5,0,0.5}, ytick={-0.5,0,0.5}]
+\addplot[cloud, cB] table[x=x, y=y] {../data/fig1_am.dat};
+\addplot[cloud, cC] table[x=x, y=y] {../data/fig1_pm.dat};
+\node[font=\scriptsize, cC, anchor=west, align=left] at (axis cs:-0.68,0.45) {PM\\$\psi=90^\circ$\\$\varepsilon=0.03$};
+\node[font=\scriptsize, cB, anchor=east, align=right] at (axis cs:0.68,-0.3) {AM\\$\psi=0^\circ$\\$\varepsilon=0.02$};
+\end{axis}
+% ---- (c) the simulated weak-grid record with its covariance ellipse ----
+\begin{axis}[name=c, axis equal image, at={(b.east)}, anchor=west, xshift=1.35cm, width=5.9cm, height=5.3cm, xlabel={$\ln\!\big(i(t)/i(t-T)\big)$}, ylabel={$\Delta\varphi$ per turn (rad)}, title={(c) simulated weak-grid record}, xmin=-4.7, xmax=4.7, ymin=-4.7, ymax=4.7, xtick={-4,-2,0,2,4}, ytick={-4,-2,0,2,4}]
+\addplot[cloud, cA] table[x=x, y=y] {../data/fig1_real.dat};
+\addplot[cE, line width=0.8pt] table[x=x, y=y] {../data/fig1_ellipse.dat};
+\node[font=\scriptsize, anchor=north west, align=left] at (axis cs:-4.4,4.55) {$2\sigma$ ellipse};
+\end{axis}
+\end{tikzpicture}
+\end{document}

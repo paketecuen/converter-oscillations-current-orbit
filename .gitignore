@@ -1,0 +1,15 @@
+# Regenerated outputs
+validation/check_figures/
+figs/*.pdf
+figs/*.aux
+figs/*.log
+
+# MATLAB, Simulink, Python and OS files
+slprj/
+*.slxc
+*.asv
+*.m~
+*.autosave
+__pycache__/
+*.pyc
+.DS_Store

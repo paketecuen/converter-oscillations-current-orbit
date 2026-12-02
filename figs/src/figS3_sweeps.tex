@@ -1,0 +1,21 @@
+\documentclass[border=1pt]{standalone}
+\input{common}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[name=a, width=8.6cm, height=5.4cm, xlabel={$f_m$ (Hz)}, title={(a) depth-0.05 sidebands: filled = detected}, xmin=0, xmax=50, ymin=0.5, ymax=5.5, ytick={1,2,3,4,5}, yticklabels={this work, matrix pencil, Taylor--Fourier, GDSC, PMU P-class}, ytick style={draw=none}]
+\foreach \m in {geo_v5, m_pencil, tf_ls, gdsc, pmu_P}{
+  \addplot[only marks, mark=square*, mark size=1.5pt, cA] table[x=fm, y=y] {../data/figS3_am_\m_det.dat};
+  \addplot[only marks, mark=square, mark size=1.5pt, cA] table[x=fm, y=y] {../data/figS3_am_\m_miss.dat};
+  \addplot[only marks, mark=*, mark size=1.5pt, cB] table[x=fm, y=y] {../data/figS3_pm_\m_det.dat};
+  \addplot[only marks, mark=o, mark size=1.5pt, cB] table[x=fm, y=y] {../data/figS3_pm_\m_miss.dat};
+}
+\end{axis}
+\begin{axis}[name=b, at={(a.east)}, anchor=west, xshift=1.5cm, width=8.6cm, height=5.4cm, xlabel={frequency ramp (Hz/s)}, ylabel={cumulative windows not read STABLE}, title={(b) no modulation, 49.5 Hz plus a ramp}, xmin=0, xmax=3, ymin=0, legend pos=north west]
+\addplot[cA, mark=*, mark size=1.4pt] table[x=ramp, y=cum_geo_v5] {../data/figS3_ramp.dat}; \addlegendentry{this work}
+\addplot[cB, mark=diamond*, mark size=1.6pt] table[x=ramp, y=cum_m_pencil] {../data/figS3_ramp.dat}; \addlegendentry{matrix pencil}
+\addplot[cC, mark=triangle*, mark size=1.6pt] table[x=ramp, y=cum_tf_ls] {../data/figS3_ramp.dat}; \addlegendentry{Taylor--Fourier}
+\addplot[cD, mark=triangle*, mark options={rotate=180}, mark size=1.6pt] table[x=ramp, y=cum_gdsc] {../data/figS3_ramp.dat}; \addlegendentry{GDSC}
+\addplot[cE, mark=square*, mark size=1.3pt] table[x=ramp, y=cum_pmu_P] {../data/figS3_ramp.dat}; \addlegendentry{PMU P-class}
+\end{axis}
+\end{tikzpicture}
+\end{document}

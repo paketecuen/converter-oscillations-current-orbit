@@ -1,0 +1,20 @@
+
+== window 10-11.5 s ==
+clean: block periods 19.6044..20.6415 ms (median 19.7646), 1/T median = 50.596 Hz
+clean D_T (const T)        min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.1253
+clean D_T (block T)        min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.1264
+clean D_T (const Tv)       min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.1243
+distorted: block periods 19.5938..20.6519 ms (median 19.7624), 1/T median = 50.601 Hz
+distorted D_T (const T)    min in 30-70 ms: tau 47.1 ms, theta +128 deg, r = 0.1260
+distorted D_T (block T)    min in 30-70 ms: tau 47.1 ms, theta +127 deg, r = 0.1276
+distorted D_T (const Tv)   min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.1243
+
+== window 10-20 s ==
+clean: block periods 19.3678..20.7457 ms (median 19.9903), 1/T median = 50.024 Hz
+clean D_T (const T)        min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.0481
+clean D_T (block T)        min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.0621
+clean D_T (const Tv)       min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.0481
+distorted: block periods 19.3521..20.7705 ms (median 19.9905), 1/T median = 50.024 Hz
+distorted D_T (const T)    min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.0481
+distorted D_T (block T)    min in 30-70 ms: tau 47.1 ms, theta +127 deg, r = 0.0649
+distorted D_T (const Tv)   min in 30-70 ms: tau 47.2 ms, theta +130 deg, r = 0.0481

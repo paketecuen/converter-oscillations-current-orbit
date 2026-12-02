@@ -1,0 +1,8 @@
+oracle wired: theta = atan2(v_beta, v_alpha) + pi/2 -> Theta_rad and 2 trig blocks; PI PLL keeps w_pu
+[    43 s] oracle wn240    Lg=0.8mH wn=240 wV=  50 | P mean=0.200 std=0.000 | f min=1.000 max=1.000 | |Ig|max=0.28 pu | 43 s sim
+[    71 s] oracle wn200    Lg=0.8mH wn=200 wV=  50 | P mean=0.200 std=0.000 | f min=1.000 max=1.000 | |Ig|max=0.28 pu | 28 s sim
+[    87 s] oracle stable   Lg=0.5mH wn=240 wV=  50 | P mean=0.200 std=0.000 | f min=1.000 max=1.000 | |Ig|max=0.28 pu | 17 s sim
+[   104 s] oracle wV300    Lg=0.5mH wn=240 wV= 300 | P mean=0.200 std=0.000 | f min=1.000 max=1.000 | |Ig|max=0.28 pu | 17 s sim
+[   122 s] oracle wV400    Lg=0.5mH wn=240 wV= 400 | P mean=0.200 std=0.000 | f min=1.000 max=1.000 | |Ig|max=0.28 pu | 18 s sim
+ORACLE DONE in 122 s
+exit=0

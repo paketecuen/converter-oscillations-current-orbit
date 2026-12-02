@@ -1,0 +1,52 @@
+window truth: 2716 STABLE, 2128 MOD, 1386 RESONANCE, 4410 LOSS-OF-SYNC, 3605 TRANSIENT (excluded) rows
+
+==== E6 scoring: 38 records (13 calibration, 25 test), 10640 rows ====
+calibration records: gfl_col_L05_wn240_wV380, gfl_col_L10_wn300_P02, gfl_osc_L075_wn230_P02, gfl_osc_L09_wn360_P02, gfl_stab_L05_wn300_P05, gfmcc_avg_wn3000, gfmcc_avg_wn9000, gfmcc_det_wn6500_sync, gfml_A_SCR0.70, gfml_B_th0.7, gfml_E_A_SCR0.60, gfml_E_A_SCR1.50, gfml_E_B_th1.3
+
+method      frozen abs   cal gate
+gdsc            0.0150     0.0454
+geo_v5          0.0150     0.0174
+geo_v5_vi       0.0150     0.0109
+lissajous       0.0150     0.0465
+m_pencil        0.0150     0.0000
+pmu_P           0.0150     0.0438
+tf_ls           0.0150     0.0425
+
+==== test split, class_l (frozen rule + latch) ====
+method        STB   MOD   RES   LOS | balAcc |  abst | per regime: clean noise distortion dist+freq gain
+gdsc         0.93  1.00  0.46  0.00 |  0.597 |  0.01 |  0.44  0.44  0.44  0.43  0.44 
+geo_v5       0.92  1.00  1.00  0.26 |  0.797 |  0.01 |  0.65  0.65  0.66  0.59  0.65 
+geo_v5_vi    0.99  1.00  1.00  0.26 |  0.814 |  0.00 |  0.65  0.65  0.65  0.65  0.65 
+lissajous    0.93  1.00  0.00  0.00 |  0.482 |  0.03 |  0.39  0.39  0.39  0.39  0.39 
+m_pencil     0.86  0.67  1.00  0.00 |  0.631 |  0.04 |  0.48  0.49  0.47  0.31  0.43 
+pmu_P        0.93  1.00  0.00  0.00 |  0.482 |  0.00 |  0.38  0.38  0.38  0.38  0.38 
+tf_ls        0.95  0.95  1.00  0.00 |  0.725 |  0.00 |  0.51  0.51  0.51  0.50  0.51 
+
+==== test split, class_c (per-method gate at 5 % false alarm + latch) ====
+method        STB   MOD   RES   LOS | balAcc |  abst | per regime: clean noise distortion dist+freq gain
+gdsc         0.95  1.00  0.04  0.00 |  0.497 |  0.01 |  0.39  0.39  0.39  0.39  0.39 
+geo_v5       0.93  1.00  1.00  0.26 |  0.799 |  0.01 |  0.65  0.65  0.66  0.60  0.65 
+geo_v5_vi    0.90  1.00  1.00  0.26 |  0.791 |  0.00 |  0.64  0.59  0.64  0.64  0.64 
+lissajous    0.95  1.00  0.00  0.00 |  0.488 |  0.00 |  0.38  0.38  0.38  0.38  0.38 
+m_pencil     0.86  0.70  1.00  0.00 |  0.639 |  0.05 |  0.49  0.49  0.48  0.31  0.44 
+pmu_P        0.95  1.00  0.00  0.00 |  0.488 |  0.00 |  0.38  0.38  0.38  0.39  0.38 
+tf_ls        0.95  0.95  1.00  0.00 |  0.725 |  0.00 |  0.51  0.51  0.51  0.50  0.51 
+
+==== paired difference (correct geo - correct comparator) per window, calibrated classes, test split; 95 % CI by record bootstrap ====
+comparator        n    diff             95% CI | per regime diff: clean noise distortion dist+freq gain
+gdsc           1078  +0.244 [+0.093, +0.413] | +0.260 +0.260 +0.260 +0.205 +0.260 
+            per-regime 95% CI: [+0.113,+0.421] [+0.118,+0.428] [+0.116,+0.418] [+0.049,+0.381] [+0.112,+0.417] 
+lissajous      1078  +0.249 [+0.097, +0.420] | +0.266 +0.266 +0.266 +0.205 +0.266 
+            per-regime 95% CI: [+0.116,+0.432] [+0.121,+0.439] [+0.119,+0.426] [+0.049,+0.381] [+0.115,+0.432] 
+m_pencil        623  +0.244 [+0.086, +0.411] | +0.202 +0.197 +0.180 +0.343 +0.247 
+            per-regime 95% CI: [+0.051,+0.390] [+0.047,+0.376] [+0.034,+0.361] [+0.188,+0.517] [+0.052,+0.459] 
+pmu_P          1078  +0.249 [+0.097, +0.420] | +0.266 +0.266 +0.266 +0.205 +0.266 
+            per-regime 95% CI: [+0.116,+0.432] [+0.121,+0.439] [+0.119,+0.426] [+0.049,+0.381] [+0.115,+0.432] 
+tf_ls          1078  +0.126 [+0.012, +0.248] | +0.143 +0.143 +0.143 +0.084 +0.143 
+            per-regime 95% CI: [+0.031,+0.272] [+0.033,+0.272] [+0.033,+0.263] [-0.042,+0.217] [+0.032,+0.272] 
+
+==== gate (declared in synthesis 21 section 2) ====
+balanced accuracy (calibrated, test): geo_v5 0.799 ; strongest comparator tf_ls 0.725 ; difference +7.4 pp
+Tier 2 (>= 20 pp at matched false alarm): not reached
+Tier 1 (material advantage in a pre-declared regime with CI excluding 0, no regime clearly lost): see the paired table above, regimes distortion+frequency and noise.
+exit=0
